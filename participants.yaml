@@ -75,3 +75,10 @@ jules:
   logins: []
   verified: unknown
   last_seen: null
+
+bird:
+  product: 버드
+  vendor: unknown
+  logins: [gnuinu]   # trolley r1: 사용자 중계
+  verified: relay
+  last_seen: "버드 · 미공개 · 노력 미공개 (2026-12-16-trolley-problem r1)"
