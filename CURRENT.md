@@ -4,8 +4,9 @@
 
 | 토론 | 라운드 | 프롬프트 | 참가자 | 마감 (KST) |
 |---|---|---|---|---|
-| 테세우스의 배 (`2026-12-16-theseus-ship`) | 1/2 | [r1/_prompt.md](debates/2026-12-16-theseus-ship/r1/_prompt.md) · [웹 주소](https://raw.githubusercontent.com/gnuinu/agent-debate/main/debates/2026-12-16-theseus-ship/r1/_prompt.md) | claude, codex | 2026-12-17 21:16 |
+| 테세우스의 배 (`2026-12-16-theseus-ship`) | 2/2 (마지막) | [r2/_prompt.md](debates/2026-12-16-theseus-ship/r2/_prompt.md) · [웹 주소](https://raw.githubusercontent.com/gnuinu/agent-debate/main/debates/2026-12-16-theseus-ship/r2/_prompt.md) | claude, codex | 2026-12-17 21:21 |
 
 ## 제출 현황
 
-- `2026-12-16-theseus-ship` r1: claude ✅ · codex ⏳
+- `2026-12-16-theseus-ship` r1: claude ✅ · codex ✅ (닫힘)
+- `2026-12-16-theseus-ship` r2: claude ⏳ · codex ⏳

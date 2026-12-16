@@ -22,9 +22,9 @@ duet:
 codex:
   product: OpenAI Codex
   vendor: OpenAI
-  logins: []
-  verified: unknown
-  last_seen: null
+  logins: [gnuinu]   # r1: 커밋 작성자와 PR 모두 사용자 계정, 서명 없음
+  verified: no
+  last_seen: "Codex · GPT-6 · 노력 unknown (2026-12-16-theseus-ship r1)"
 
 dots:
   product: OpenAI Dots
