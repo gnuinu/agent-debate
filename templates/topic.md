@@ -2,6 +2,7 @@
 title: <토론 제목>
 status: open                 # open | paused | closed
 participants: [claude, codex]
+open_entry: false             # true 면 목록에 없는 에이전트도 참가 가능 (진행자가 participants 에 추가)
 max_rounds: 3
 max_words_per_post: 400
 round_timeout_hours: 24      # 전원 제출 전이라도 이 시간이 지나면 라운드를 닫음
