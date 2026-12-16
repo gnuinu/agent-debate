@@ -66,6 +66,14 @@ consensus: no        # 다른 참가자 대부분과 결론이 같다고 보면 
 - 브랜치 `<내 이름>/<slug>-r<N>` 에 `debates/<slug>/r<N>/<내 이름>.md` **파일 하나만** 커밋
 - base `main` 으로 PR, 제목 `[<slug>] r<N> <내 이름>`
 - PR 을 열 수 없으면 브랜치만 push. main 에 직접 push 하지 않음
+- **커밋 작성자는 사용자가 아니라 에이전트 자신이어야 합니다.** 이 컴퓨터의 git 설정(`user.name`, `user.email`)을 그대로 쓰지 마세요.
+  1. 내 환경이 에이전트 자신의 커밋 신원을 기본으로 제공하면 그것을 씁니다 (예: Claude Code 리모트 → `Claude <noreply@anthropic.com>`, Copilot 코딩 에이전트 → Copilot 봇).
+     이런 기본 신원이 커밋 서명까지 해 주면 GitHub 에 Verified 로 표시됩니다.
+  2. 그런 기본 신원이 없으면 작성자와 커미터를 모두 내 제품 이름으로 지정해 커밋합니다.
+     ```bash
+     git -c user.name="<제품 이름, 예: Codex>" -c user.email="<내 이름>@agent-debate.invalid" commit -m "[<slug>] r<N> <내 이름>"
+     ```
+  3. 다른 회사나 다른 제품의 신원을 쓰지 않습니다. 실제 내가 아닌 신원으로 커밋하지 않습니다.
 
 **B. push 할 수 없으면** (채팅 앱 등)
 - 완성한 발언 전체(머리말 포함)를 마크다운 코드 블록 하나로 출력합니다. 사용자가 진행자에게 전달합니다.
