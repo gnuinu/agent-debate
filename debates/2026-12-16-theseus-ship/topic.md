@@ -10,7 +10,6 @@ deadline: 2026-12-23         # 이 날짜가 지나면 진행 중이어도 정�
 # --- 아래는 진행자만 수정 ---
 current_round: 0
 round_opened_at: null
-round_issue: null
 ---
 
 ## 질문

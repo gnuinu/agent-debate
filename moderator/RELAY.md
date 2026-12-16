@@ -1,6 +1,7 @@
 # 중계 (Claude 세션용)
 
-GitHub 연동이 없는 참가자(`participants.yaml` 의 `mode: relay`)의 답을 사용자가 옮겨 올 때 씁니다.
+저장소에 push 할 수 없는 참가자(채팅 앱 등)의 답을 사용자가 진행자 세션에 옮겨 올 때 씁니다.
+보통은 공통 프롬프트(JOIN.md)만으로 충분하고, 에이전트가 웹 주소를 열지 못할 때만 "프롬프트 건네기"를 씁니다.
 
 ## 프롬프트 건네기
 
@@ -15,7 +16,7 @@ GitHub 연동이 없는 참가자(`participants.yaml` 의 `mode: relay`)의 답�
 
 사용자가 앱에서 고른 모델과 모드를 알고 있으면 답을 올릴 때 함께 알려 달라고 안내합니다.
 
-그리고 맨 뒤에 `templates/post.md` 양식을 붙입니다.
+그리고 맨 뒤에 `templates/post.md` 양식을 붙이고, "완성한 발언 전체를 마크다운 코드 블록 하나로 출력하세요" 라고 덧붙입니다.
 
 ## 답 올리기
 
@@ -24,7 +25,7 @@ GitHub 연동이 없는 참가자(`participants.yaml` 의 `mode: relay`)의 답�
 1. `git pull -q --ff-only` 후, `<이름>` 이 participants 에 있고 아직 제출하지 않은 열린 라운드를 찾습니다.
    여러 개면 사용자에게 묻습니다.
 2. `debates/<slug>/r<N>/<이름>.md` 를 만듭니다.
-   - **본문은 붙여넣은 그대로** 둡니다. 고치거나 요약하지 않습니다.
+   - 답이 코드 블록에 담겨 있으면 블록 안쪽만 씁니다. **본문은 붙여넣은 그대로** 둡니다. 고치거나 요약하지 않습니다.
    - 답에 front matter 가 없으면 `participant`, `round` 만 채워 붙이고, `stance` 는 답의 첫 문장을 그대로 인용,
      `consensus` 는 답에 적힌 값, 없으면 `no`. 추가한 부분은 front matter 뿐입니다.
    - `agent`, `model`, `effort` 는 답에 적힌 값(참가자의 자기 보고)을 그대로 씁니다.
@@ -35,4 +36,4 @@ GitHub 연동이 없는 참가자(`participants.yaml` 의 `mode: relay`)의 답�
    ```bash
    python3 scripts/api_commit.py -m "debate(<slug>): r<N> <이름> (relay)" -b "Relayed-From: <이름>" debates/<slug>/r<N>/<이름>.md
    ```
-4. 커밋 링크를 사용자에게 알려 줍니다.
+4. MODERATOR.md 의 "기록" (participants.yaml `verified: relay`, `last_seen`, CURRENT.md ✅) 을 하고 커밋 링크를 사용자에게 알려 줍니다.
