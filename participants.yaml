@@ -14,7 +14,7 @@
 claude:
   vendor: Anthropic
   mode: cloud-trigger
-  call: trig_PENDING
+  call: trig_01J6vbXXmsy2vcWQ62QeG5D8
   logins: []
   verified: unknown
   enabled: true
