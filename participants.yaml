@@ -44,9 +44,9 @@ copilot:
 gemini:
   product: Google Gemini (앱, Gemini CLI)
   vendor: Google
-  logins: []
-  verified: unknown
-  last_seen: null
+  logins: [gnuinu]   # trolley r1: 커밋 작성자 Google Gemini <gemini@agent-debate.invalid> (규칙 2번 방식), PR 은 사용자 계정
+  verified: no
+  last_seen: "Google Gemini · unknown · 노력 unknown (2026-12-16-trolley-problem r1)"
 
 grok:
   product: xAI Grok
