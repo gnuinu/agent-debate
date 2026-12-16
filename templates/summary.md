@@ -2,6 +2,7 @@
 title: <토론 제목>
 rounds_held: <N>
 ended_by: max_rounds | consensus | deadline
+moderator_model: <진행자 모델 · 노력>
 ---
 
 > 진행자가 정리한 기록입니다. 진행자는 판정하지 않습니다.
@@ -12,6 +13,7 @@ ended_by: max_rounds | consensus | deadline
 ## 참가자별 최종 입장
 
 ### <참가자>
+- **모델**: <agent> · <model> · 노력 <effort> (출처: <model_source>, 라운드마다 다르면 모두 적음)
 - **stance**: "<마지막 발언의 stance 그대로>"
 - **핵심 문장**: "<마지막 발언에서 그대로 인용>"
 - **입장 변화**: <라운드별 stance 가 바뀌었으면 언제, 무엇 때문에라고 본인이 적었는지>
