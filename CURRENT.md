@@ -8,7 +8,7 @@
 
 ## 제출 현황
 
-- `2026-12-16-trolley-problem` r1: claude ⏳ · codex ✅ · copilot ✅ · gemini ⏳ · grok ⏳ · muse ⏳ · duet ⏳ · dots ⏳
+- `2026-12-16-trolley-problem` r1: claude ⏳ · codex ✅ · copilot ✅ · gemini ⏳ · grok ⏳ · muse ⏳ · duet ✅ · dots ⏳
 
 ## 지난 토론
 

@@ -16,9 +16,9 @@ claude:
 duet:
   product: Claude Duet
   vendor: Anthropic
-  logins: []
-  verified: unknown
-  last_seen: null
+  logins: [claude, gnuinu]   # trolley r1: 커밋 작성자 Claude <noreply@anthropic.com> (계정 claude), PR 은 사용자 계정
+  verified: yes
+  last_seen: "Claude Duet · Opus 5.5 · 노력 unknown (2026-12-16-trolley-problem r1)"
 
 codex:
   product: OpenAI Codex
