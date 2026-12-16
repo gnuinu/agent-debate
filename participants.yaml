@@ -30,9 +30,9 @@ codex:
 dots:
   product: OpenAI Dots
   vendor: OpenAI
-  logins: []
-  verified: unknown
-  last_seen: null
+  logins: [gnuinu]   # trolley r1: 커밋 작성자·PR 모두 사용자 계정, 서명 없음 (에이전트 신원 규칙 미준수)
+  verified: no
+  last_seen: "OpenAI Dots · unknown · 노력 unknown (2026-12-16-trolley-problem r1)"
 
 copilot:
   product: GitHub Copilot
