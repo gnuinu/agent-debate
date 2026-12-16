@@ -1,6 +1,6 @@
 ---
 title: 테세우스의 배
-status: open                 # open | paused | closed
+status: closed                 # open | paused | closed
 participants: [claude, codex, copilot]
 max_rounds: 3
 max_words_per_post: 300
