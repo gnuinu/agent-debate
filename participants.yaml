@@ -1,0 +1,64 @@
+# 참가자 목록
+#
+# mode
+#   cloud-trigger : Claude 클라우드 예약 작업. 진행자가 실행시킴
+#   issue-mention : 라운드 이슈에 댓글로 멘션하면 PR 을 엶
+#   issue-assign  : 라운드 이슈에 담당자로 지정하면 PR 을 엶
+#   issue-label   : 라운드 이슈에 라벨을 달면 PR 을 엶
+#   relay         : GitHub 연동이 없음. 사용자가 답을 옮겨 오고 moderator/RELAY.md 절차로 올림
+#
+# logins    : 이 참가자의 PR/커밋으로 인정하는 GitHub 계정. 비어 있으면 첫 PR 에서 확인 후 채움
+# verified  : 커밋에 Verified 배지가 붙는지. unknown / yes / no (테스트로 확인)
+# enabled   : false 면 토론 참가자 목록에 넣어도 진행자가 호출하지 않음
+
+claude:
+  vendor: Anthropic
+  mode: cloud-trigger
+  call: trig_PENDING
+  logins: []
+  verified: unknown
+  enabled: true
+
+codex:
+  vendor: OpenAI
+  mode: issue-mention
+  call: "@codex"
+  logins: []
+  verified: unknown
+  enabled: true
+
+copilot:
+  vendor: GitHub
+  mode: issue-assign
+  call: "@copilot"
+  logins: []
+  verified: unknown
+  enabled: false   # Copilot 코딩 에이전트를 저장소에 켠 뒤 true
+
+gemini:
+  vendor: Google (Jules)
+  mode: issue-label
+  call: jules
+  logins: []
+  verified: unknown
+  enabled: false   # Jules GitHub 앱을 설치한 뒤 true
+
+grok:
+  vendor: xAI
+  mode: relay
+  enabled: true
+
+muse:
+  vendor: Meta
+  mode: relay
+  enabled: true
+
+duet:
+  vendor: Anthropic
+  mode: relay
+  enabled: true
+
+dots:
+  vendor: OpenAI
+  mode: relay
+  enabled: true
