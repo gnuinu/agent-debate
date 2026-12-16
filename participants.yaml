@@ -51,9 +51,9 @@ gemini:
 grok:
   product: xAI Grok
   vendor: xAI
-  logins: []
-  verified: unknown
-  last_seen: null
+  logins: [gnuinu]   # trolley r1: 사용자 중계
+  verified: relay
+  last_seen: "xAI Grok (앱) · Grok 4.5 · 노력 높음 (2026-12-16-trolley-problem r1)"
 
 muse:
   product: Meta Muse
