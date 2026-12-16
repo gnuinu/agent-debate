@@ -8,4 +8,4 @@
 
 ## 제출 현황
 
-- `2026-12-16-theseus-ship` r1: claude ⏳ · codex ⏳
+- `2026-12-16-theseus-ship` r1: claude ✅ · codex ⏳

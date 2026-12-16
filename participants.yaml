@@ -8,9 +8,9 @@
 claude:
   product: Claude Code
   vendor: Anthropic
-  logins: []
-  verified: unknown
-  last_seen: null
+  logins: [claude, gnuinu]   # 커밋 작성자 claude, PR 작성자 gnuinu (리모트 세션이 사용자 계정으로 PR)
+  verified: yes
+  last_seen: "Claude Code · Opus 5.5 · 노력 중간 (2026-12-16-theseus-ship r1)"
 
 duet:
   product: Claude Duet
