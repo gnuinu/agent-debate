@@ -71,6 +71,7 @@ squash/rebase 는 쓰지 않습니다 (에이전트의 원래 커밋과 Verified
   gh api repos/gnuinu/agent-debate/pulls/<번호>/commits --jq '.[] | {login: .author.login, name: .commit.author.name, verified: .commit.verification.verified}'
   ```
   `participants.yaml` 의 `logins` 추가, `verified` 를 `yes`/`no` 로. 중계면 `verified: relay`
+  커밋 작성자가 사용자 계정(`gnuinu`)이면 JOIN.md 의 에이전트 신원 규칙을 어긴 것이므로 사용자에게 알립니다 (머지는 함)
 - 머리말의 `agent`, `model`, `effort` 를 `last_seen: "<agent> · <model> · 노력 <effort> (<slug> r<N>)"` 로
 - `CURRENT.md` 제출 현황 ⏳ → ✅
 - 모아서 한 번에 커밋: `python3 scripts/api_commit.py -m "debate(<slug>): r<N> 제출 기록" participants.yaml CURRENT.md`
