@@ -20,7 +20,7 @@
 
 ## 라운드 열기
 
-1. `templates/prompt.md` 를 채워 `debates/<slug>/r<N>/_prompt.md` 작성
+1. `templates/prompt.md` 를 채워 (`{participants}`: 참가자 목록, `{round_deadline}`: 지금 + round_timeout_hours) `debates/<slug>/r<N>/_prompt.md` 작성
    - `{question}`, `{background}`, `{user_notes}`: topic.md 의 각 절 그대로 (비었으면 "없음")
    - `{previous_posts}`: r1 ~ r<N-1> 의 모든 발언 파일(`_prompt.md` 제외) 전문을 `### r<k> · <이름>` 아래에 그대로. N=1 이면 "없음 (첫 라운드)"
    - `{last_round_note}`: N = max_rounds 면 "이번이 마지막 라운드입니다. 최종 입장과 consensus 를 분명히 하세요." 아니면 "마지막 라운드가 아닙니다."

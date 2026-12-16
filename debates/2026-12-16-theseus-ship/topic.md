@@ -8,8 +8,8 @@ round_timeout_hours: 24      # 전원 제출 전이라도 이 시간이 지나�
 early_stop: consensus        # 2라운드부터, 제출자 전원이 consensus: yes 면 조기 종료
 deadline: 2026-12-23         # 이 날짜가 지나면 진행 중이어도 정리
 # --- 아래는 진행자만 수정 ---
-current_round: 0
-round_opened_at: null
+current_round: 1
+round_opened_at: 2026-12-16T21:16:00+09:00
 ---
 
 ## 질문
