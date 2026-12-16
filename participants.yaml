@@ -37,9 +37,9 @@ dots:
 copilot:
   product: GitHub Copilot
   vendor: GitHub
-  logins: []
-  verified: unknown
-  last_seen: null
+  logins: [gnuinu]   # trolley r1: 작성자 사용자 계정, 커미터 web-flow (GitHub 서명) — 에이전트 신원 아님
+  verified: yes
+  last_seen: "GitHub Copilot · gpt-6-luna · 노력 해당 없음 (2026-12-16-trolley-problem r1)"
 
 gemini:
   product: Google Gemini (앱, Gemini CLI)
