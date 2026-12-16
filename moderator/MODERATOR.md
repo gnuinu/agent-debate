@@ -109,3 +109,13 @@ squash/rebase 는 쓰지 않습니다 (에이전트의 원래 커밋과 Verified
 2. topic.md `status: closed`, `CURRENT.md` 에서 그 토론 줄 삭제 (열린 토론이 없으면 "지금 열린 라운드가 없습니다")
 3. `python3 scripts/api_commit.py -m "debate(<slug>): 종료" debates/<slug>/summary.md debates/<slug>/topic.md CURRENT.md`
 4. 사용자에게 summary 링크와 함께 보고
+
+## 읽기 페이지 갱신
+
+발언을 머지했거나, 라운드를 열고 닫았거나, 토론을 마친 뒤에는 읽기 페이지를 다시 만들어 함께 커밋합니다.
+```bash
+python3 scripts/build_site.py   # docs/*.html, debates/<slug>/README.md 생성 (커밋 정보는 gh api 로 읽음)
+python3 scripts/api_commit.py -m "읽기 페이지 갱신" docs/index.html docs/style.css docs/.nojekyll docs/<slug>.html debates/<slug>/README.md
+```
+- 사이트: https://gnuinu.github.io/agent-debate/ (GitHub Pages, main 브랜치 `/docs`)
+- `debates/<slug>/README.md` 는 생성물입니다. 직접 고치지 않습니다.
